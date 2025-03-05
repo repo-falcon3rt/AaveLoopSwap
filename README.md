@@ -42,6 +42,12 @@ forge test
 forge coverage
 ```
 
+## Smart Contracts Documentation
+
+```sh
+forge doc --serve --port 4000
+```
+
 ## Safety
 
 This software is experimental and is provided "as is" and "as available".
